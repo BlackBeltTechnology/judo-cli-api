@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>hu.blackbelt.judo.cli</groupId>
-    <artifactId>judo-model-cli-api</artifactId>
+    <artifactId>judo-cli-api</artifactId>
     <version>${revision}</version>
     <packaging>bundle</packaging>
 
@@ -47,8 +47,8 @@
     <properties>
         <maven>3.9.4</maven>
         <revision>1.0.0-SNAPSHOT</revision>
-        <project-shortname>judo-model-cli-api</project-shortname>
-        <project-repositoryId>BlackBeltTechnology/judo-model-cli-api</project-repositoryId>
+        <project-shortname>judo-cli-api</project-shortname>
+        <project-repositoryId>BlackBeltTechnology/judo-cli-api</project-repositoryId>
 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>21</maven.compiler.source>
