@@ -33,17 +33,6 @@
         </license>
     </licenses>
 
-    <developers>
-        <developer>
-            <id>robson</id>
-            <name>Robert Csakany</name>
-            <email>robert.csakany@blackbelt.hu</email>
-            <url>https://github.com/robertcsakany</url>
-            <organization>BlackBelt Technology</organization>
-            <organizationUrl>http://www.blackbelt.hu</organizationUrl>
-        </developer>
-    </developers>
-
     <properties>
         <maven>3.9.4</maven>
         <revision>1.0.0-SNAPSHOT</revision>
