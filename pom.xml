@@ -18,8 +18,8 @@
         <maven.compiler.target>21</maven.compiler.target>
 
         <slf4j-version>2.0.16</slf4j-version>
-        <emf-ecore-version>2.38.0</emf-ecore-version>
-        <emf-common-version>2.41.0</emf-common-version>
+        <emf-ecore-version>2.23.0</emf-ecore-version>
+        <emf-common-version>2.21.0</emf-common-version>
         <guava-version>33.5.0-jre</guava-version>
     </properties>
 
