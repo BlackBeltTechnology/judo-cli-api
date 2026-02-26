@@ -59,7 +59,8 @@ wercker.env
 
 # Maven wrapper - keep the jar
 !.mvn/wrapper/maven-wrapper.jar
-.claude
+.claude/commands/opsx
+.claude/skills/openspec-*.md
 .gemini
 .opencode
 .agent
