@@ -23,6 +23,15 @@ Key facts:
 - [src/main/java/hu/blackbelt/judo/cli/api/ValidationType.java](src/main/java/hu/blackbelt/judo/cli/api/ValidationType.java): Enum defining available validation engines (currently only EPSILON)
 - [src/main/java/hu/blackbelt/judo/cli/api/CliValidationException.java](src/main/java/hu/blackbelt/judo/cli/api/CliValidationException.java): Structured validation error container with pre-formatted CLI output
 
+## Used by
+
+- [judo-meta-asm](../judo-meta-asm): models/judo-meta-asm
+- [judo-meta-esm](../judo-meta-esm): models/judo-meta-esm
+- [judo-meta-psm](../judo-meta-psm): models/judo-meta-psm
+- [judo-meta-rdbms](../judo-meta-rdbms): models/judo-meta-rdbms
+- [judo-meta-ui](../judo-meta-ui): models/judo-meta-ui
+- [judo-model-cli](../../runtime/judo-model-cli): runtime/judo-model-cli
+
 ## Optional
 
 - [pom.xml](pom.xml): Maven build configuration with OSGi bundle packaging and dependency versions
