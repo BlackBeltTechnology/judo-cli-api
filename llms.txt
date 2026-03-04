@@ -1,0 +1,30 @@
+# JUDO CLI API
+
+> API contracts and caching layer that decouple `judo-model-cli` from JUDO metamodel implementations (ESM, PSM, ASM, RDBMS, UI), breaking circular dependencies.
+
+Key facts:
+- Java 21, single-module Maven project with OSGi bundle packaging
+- Eclipse EMF for EObject/EClass/ResourceSet metamodel types
+- Google Guava 33.5.0-jre for high-performance bidirectional FQN caching (LoadingCache with weak keys)
+- Epsilon (EVL) for model validation
+- CI-friendly `${revision}` versioning via flatten-maven-plugin
+- License: Eclipse Public License 2.0 (EPL-2.0)
+
+## Docs
+
+- [README.md](README.md): Project overview, architecture diagrams, and usage examples
+- [AGENTS.md](AGENTS.md): Developer guide with build commands, directory structure, and coding conventions
+
+## Source — Core API
+
+- [src/main/java/hu/blackbelt/judo/cli/api/FqnResolver.java](src/main/java/hu/blackbelt/judo/cli/api/FqnResolver.java): Interface for bidirectional FQN-to-EObject resolution, pattern matching, and XMI ID support
+- [src/main/java/hu/blackbelt/judo/cli/api/FqnCache.java](src/main/java/hu/blackbelt/judo/cli/api/FqnCache.java): Guava-based dual-level cache (forward FQN-to-EObject, reverse EObject-to-FQN) with configurable TTL
+- [src/main/java/hu/blackbelt/judo/cli/api/ModelValidator.java](src/main/java/hu/blackbelt/judo/cli/api/ModelValidator.java): Interface for invoking Epsilon EVL validation on models
+- [src/main/java/hu/blackbelt/judo/cli/api/ValidationType.java](src/main/java/hu/blackbelt/judo/cli/api/ValidationType.java): Enum defining available validation engines (currently only EPSILON)
+- [src/main/java/hu/blackbelt/judo/cli/api/CliValidationException.java](src/main/java/hu/blackbelt/judo/cli/api/CliValidationException.java): Structured validation error container with pre-formatted CLI output
+
+## Optional
+
+- [pom.xml](pom.xml): Maven build configuration with OSGi bundle packaging and dependency versions
+- [.github/workflows/build.yml](.github/workflows/build.yml): Primary CI pipeline — build, deploy, Sonar analysis
+- [.github/workflows/release.yml](.github/workflows/release.yml): Release orchestration — develop-to-master promotion and version bumps
