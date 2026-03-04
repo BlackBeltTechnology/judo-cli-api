@@ -48,7 +48,7 @@ gitGraph
     merge bugfix/JNG-4
     checkout develop
     merge release/1.0-beta1
-    checkout main
+    checkout master
     merge release/1.0-beta1 tag: "v1.0-beta1"
     checkout develop
     commit id: "dev-3"
@@ -60,11 +60,11 @@ gitGraph
     merge support/JNG-5
     checkout develop
     merge release/1.0-beta2
-    checkout main
+    checkout master
     merge release/1.0-beta2 tag: "v1.0-beta2"
     branch hotfix/JNG-6
     commit id: "hot6-1"
-    checkout main
+    checkout master
     merge hotfix/JNG-6 tag: "v1.0-beta2.1"
     checkout develop
     merge hotfix/JNG-6
