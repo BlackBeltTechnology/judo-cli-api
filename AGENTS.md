@@ -61,7 +61,7 @@ This is a single-module project. All source code lives in one package:
 ## Technology Stack
 
 ### Core Technologies
-- **Java 21** — source and target
+- **Java 21** — API and bytecode level (`<release>21</release>`); CI builds on JDK 25
 - **Eclipse EMF** — EObject, EClass, ResourceSet (Ecore 2.23.0, Common 2.21.0)
 - **Google Guava 33.5.0-jre** — LoadingCache with weak keys, ConcurrentHashMap
 - **SLF4J 2.0.16** — Logging facade
@@ -109,7 +109,7 @@ This is a single-module project. All source code lives in one package:
 ## Development Environment
 
 **Required:**
-- Java 21 JDK
+- JDK 21 or newer (CI uses JDK 25)
 - Maven 3.x+ (or use included `./mvnw` wrapper)
 
 **JVM configuration** (auto-applied via `.mvn/jvm.config`):
